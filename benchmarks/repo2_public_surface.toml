@@ -1,0 +1,31 @@
+source = "public_fallback"
+note = "The original ultraworkers/claw-code repository was unavailable during implementation. This file records a conservative fallback surface derived from public descriptions until a full mirror can be scanned."
+
+commands = [
+  "chat",
+  "tui",
+  "diff",
+  "review",
+  "settings",
+  "tools",
+  "sessions",
+]
+
+tools = [
+  "shell",
+  "file_read",
+  "file_write",
+  "file_edit",
+  "glob",
+  "grep",
+  "web_fetch",
+  "web_search",
+]
+
+subsystems = [
+  "python_runtime",
+  "rust_runtime",
+  "tui",
+  "tests",
+  "parity_harness",
+]
